@@ -48,12 +48,12 @@ x install threatdeck
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 1 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-02 | 0 | 1 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-04 | 2 | 2 | 0 | 0 | 0 | 20 |
-| 360d | 2025-12-06 | 8 | 2 | 0 | 4 | 1 | 88 |
-| last720d | 2024-12-11 | 8 | 2 | 0 | 4 | 1 | 90 |
+| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 1 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-03 | 0 | 1 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-05 | 2 | 2 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-07 | 8 | 2 | 0 | 4 | 1 | 88 |
+| last720d | 2024-12-12 | 8 | 2 | 0 | 4 | 1 | 90 |
 
 ## Release 资产
 
@@ -64,6 +64,14 @@ x install threatdeck
 | [ThreatDeck-x86_64-linux](https://github.com/gripebomb/threatdeck/releases/download/v0.6.0/ThreatDeck-x86_64-linux) | 9.7 MiB | `native/linux/x64` |
 | [ThreatDeck-x86_64-macos](https://github.com/gripebomb/threatdeck/releases/download/v0.6.0/ThreatDeck-x86_64-macos) | 8.6 MiB | `native/darwin/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/threatdeck) 上共有 **3** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.6.0` | ✅ latest |
+
 ## 改进这些数据
 
 threatdeck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `threatdeck` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -73,4 +81,4 @@ threatdeck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T14:26:27Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:14:15Z._

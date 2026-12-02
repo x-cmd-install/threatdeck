@@ -48,12 +48,12 @@ Total: **23,059** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 1 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-02 | 0 | 1 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-04 | 2 | 2 | 0 | 0 | 0 | 20 |
-| 360d | 2025-12-06 | 8 | 2 | 0 | 4 | 1 | 88 |
-| last720d | 2024-12-11 | 8 | 2 | 0 | 4 | 1 | 90 |
+| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 1 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-03 | 0 | 1 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-05 | 2 | 2 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-07 | 8 | 2 | 0 | 4 | 1 | 88 |
+| last720d | 2024-12-12 | 8 | 2 | 0 | 4 | 1 | 90 |
 
 ## Release assets
 
@@ -64,6 +64,14 @@ Total: **23,059** lines of code across **80** files in the top 5 languages.
 | [ThreatDeck-x86_64-linux](https://github.com/gripebomb/threatdeck/releases/download/v0.6.0/ThreatDeck-x86_64-linux) | 9.7 MiB | `native/linux/x64` |
 | [ThreatDeck-x86_64-macos](https://github.com/gripebomb/threatdeck/releases/download/v0.6.0/ThreatDeck-x86_64-macos) | 8.6 MiB | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/threatdeck). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.6.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for threatdeck lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `threatdeck` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +81,4 @@ Install metadata for threatdeck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T14:26:26Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:14:14Z._
