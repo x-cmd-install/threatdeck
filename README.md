@@ -48,12 +48,12 @@ Total: **23,059** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 1 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-03 | 0 | 1 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-05 | 2 | 2 | 0 | 0 | 0 | 20 |
-| 360d | 2025-12-07 | 8 | 2 | 0 | 4 | 1 | 88 |
-| last720d | 2024-12-12 | 8 | 2 | 0 | 4 | 1 | 90 |
+| 30d | 2026-11-03 | 0 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 1 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-04 | 0 | 1 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-06 | 1 | 2 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-08 | 8 | 2 | 0 | 4 | 1 | 88 |
+| last720d | 2024-12-13 | 8 | 2 | 0 | 4 | 1 | 90 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for threatdeck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:14:14Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:53:08Z._
