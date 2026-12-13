@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 498,
       "digest": "sha256:1d792e6c8ea9fdf0da3ded5d9c4ed68c4b67fb4d7d1e8b6e06976d53d3dfcfe6",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T22:27:49Z",
       "updated_at": "2026-12-11T22:27:49Z",
       "browser_download_url": "https://github.com/gripebomb/ThreatDeck/releases/download/v0.7.0/SHA256SUMS"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11428264,
       "digest": "sha256:d782368186f0abe0c6d99b97e72918202372b4d807ef8769abc3a5f52f5090bf",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-11T22:27:49Z",
       "updated_at": "2026-12-11T22:27:50Z",
       "browser_download_url": "https://github.com/gripebomb/ThreatDeck/releases/download/v0.7.0/ThreatDeck-x86_64-linux"
