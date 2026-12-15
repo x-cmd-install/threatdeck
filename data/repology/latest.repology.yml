@@ -2,8 +2,8 @@
   srcname: threatdeck-bin
   binname: threatdeck-bin
   visiblename: threatdeck-bin
-  version: 0.6.0
-  origversion: 0.6.0-1
+  version: 0.7.0
+  origversion: 0.7.0-1
   status: newest
   summary: Threat intelligence monitoring and alerting for the terminal
   maintainers:
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: threatdeck
   visiblename: threatdeck
-  version: 0.6.0
+  version: 0.7.0
   origversion: null
   status: newest
   summary: TUI threat intelligence monitoring and alerting platform
