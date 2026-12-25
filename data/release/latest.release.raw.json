@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9338096,
       "digest": "sha256:9a70ab861db0bc276e5bb80a19dec2b7235a754db51254976eae982741e279b7",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T22:27:49Z",
       "updated_at": "2026-12-11T22:27:50Z",
       "browser_download_url": "https://github.com/gripebomb/ThreatDeck/releases/download/v0.7.0/ThreatDeck-aarch64-macos"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11428264,
       "digest": "sha256:d782368186f0abe0c6d99b97e72918202372b4d807ef8769abc3a5f52f5090bf",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-11T22:27:49Z",
       "updated_at": "2026-12-11T22:27:50Z",
       "browser_download_url": "https://github.com/gripebomb/ThreatDeck/releases/download/v0.7.0/ThreatDeck-x86_64-linux"
