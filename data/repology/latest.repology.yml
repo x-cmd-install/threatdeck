@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: threatdeck-bin
+  binname: threatdeck-bin
+  visiblename: threatdeck-bin
+  version: 0.7.0
+  origversion: 0.7.0-1
+  status: newest
+  summary: Threat intelligence monitoring and alerting for the terminal
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: threatdeck-bin
   binname: threatdeck-bin
